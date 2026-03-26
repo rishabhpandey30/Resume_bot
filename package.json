@@ -1,0 +1,23 @@
+{
+  "name": "resume-analyzer-bot",
+  "version": "1.0.0",
+  "description": "AI-powered Resume Analyzer Telegram Bot",
+  "main": "bot/telegramBot.js",
+  "scripts": {
+    "start": "node bot/telegramBot.js",
+    "dev": "nodemon bot/telegramBot.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.6.8",
+    "docx": "^8.5.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "groq-sdk": "^1.1.2",
+    "mammoth": "^1.8.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "openai": "^4.47.1",
+    "pdf-parse": "^1.1.1",
+    "pdfjs-dist": "^5.5.207"
+  }
+}
